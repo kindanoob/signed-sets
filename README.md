@@ -1,5 +1,7 @@
 # Signed sets that avoid one scalar product
 
+[![DOI](https://zenodo.org/badge/github/1520435364.svg)](https://doi.org/10.5281/zenodo.25864848)
+
 Take n positions in a row. A *signed k-set* chooses k of them and puts a plus or a minus on each. The other positions stay 0. To compare two signed k-sets, look at their common positions and compute
 
 > (number of equal signs) − (number of opposite signs).
